@@ -1,6 +1,6 @@
 # Table of Contents:
 1. [Galaxy Editor](https://github.com/RealTheSunCat/Whitehole/wiki/#Galaxy-Editor)
-   - [Controls](https://github.com/RealTheSunCat/Whitehole/wiki/Editing-Galaxies/##Controls)
+   - [Controls](https://github.com/RealTheSunCat/Whitehole/wiki/Editing-Galaxies/#Controls)
    - [Object Types](https://github.com/RealTheSunCat/Whitehole/wiki/Editing-Galaxies/#Object-Types)
 3. BCSV Editor (WIP)
    - Hash Generator (WIP)
