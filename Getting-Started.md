@@ -2,7 +2,7 @@
 1. [Installing Whitehole](https://github.com/RealTheSunCat/Whitehole/wiki/Getting-Started/#Installing-Whitehole)
 2. [Object Database](https://github.com/RealTheSunCat/Whitehole/wiki/Getting-Started/#Object-Database)
 3. [Game Files](https://github.com/RealTheSunCat/Whitehole/wiki/Getting-Started/#Game-Files)
-4. [Next Steps]
+4. [Next Steps](https://github.com/RealTheSunCat/Whitehole/wiki/Getting-Started/#Next-Steps)
 
 # Installing Whitehole
 Installing Whitehole might help if you want to use it, go to the [releases page](https://github.com/RealTheSunCat/Whitehole/releases) and download either the latest Release or the Auto Build. **Be sure to download the `Whitehole.zip` file!**
