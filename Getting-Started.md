@@ -1,4 +1,4 @@
-# Table of Contents
+# Table of Contents:
 1. [Installing Whitehole](https://github.com/RealTheSunCat/Whitehole/wiki/Getting-Started/#Installing-Whitehole)
 2. [Object Database](https://github.com/RealTheSunCat/Whitehole/wiki/Getting-Started/#Object-Database)
 3. [Game Files](https://github.com/RealTheSunCat/Whitehole/wiki/Getting-Started/#Game-Files)
