@@ -1,4 +1,4 @@
-Welcome to the Whitehole wiki!
+- Welcome to the Whitehole wiki!
 
 This Wiki page is where a guide to using Whitehole can be found.
 ![Image of EggStarGalaxy](https://media.discordapp.net/attachments/713356306572115990/925726853505888266/unknown.png)
