@@ -25,4 +25,4 @@ In Whitehole, click `Select game folder` and navigate to `[your game file locati
 ![DATA > files](https://media.discordapp.net/attachments/713356306572115990/925735120508420216/unknown.png)
 
 # Next Steps
-Now that you have Whitehole setup and ready for use, you can continue to the next page (if you want)
+Now that you have Whitehole setup and ready for use, you can check out the [Editing Galaxies](https://github.com/RealTheSunCat/Whitehole/wiki/Editing-Galaxies) if you'd like.
