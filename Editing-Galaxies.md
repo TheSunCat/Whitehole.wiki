@@ -2,7 +2,7 @@
 1. [Galaxy Editor](https://github.com/RealTheSunCat/Whitehole/wiki/#Galaxy-Editor)
    - [Controls](https://github.com/RealTheSunCat/Whitehole/wiki/Editing-Galaxies/#Controls)
    - [Object Types](https://github.com/RealTheSunCat/Whitehole/wiki/Editing-Galaxies/#Object-Types)
-3. BCSV Editor (WIP)
+3. [BCSV Editor](https://github.com/RealTheSunCat/Whitehole/wiki/#Galaxy-Editor)
    - Hash Generator (WIP)
 4. MSBT Editor (WIP)
 
@@ -56,4 +56,4 @@ In Super Mario Galaxy, there are several Object Types. Some examples are planets
 ![SMG2 Add Object Menu](https://cdn.discordapp.com/attachments/713356306572115990/925740252415549441/unknown.png)
 
 # BCSV Editor 
-(WIP)
+The BCSV Editor is where all BCSV Tables can be edited. An example of a BCSV file is a galaxies Scenario Data, the SMG2 ScenrioBGMInfo, 
