@@ -56,4 +56,4 @@ In Super Mario Galaxy, there are several Object Types. Some examples are planets
 ![SMG2 Add Object Menu](https://cdn.discordapp.com/attachments/713356306572115990/925740252415549441/unknown.png)
 
 # BCSV Editor 
-The BCSV Editor is where all BCSV Tables can be edited. An example of a BCSV file is a galaxies Scenario Data, the SMG2 ScenrioBGMInfo, 
+The BCSV Editor is where all BCSV Tables can be edited. Examples of a BCSV file is a galaxies Scenario Data, the SMG2 ScenarioBGMInfo, the PlanetMapDataTable, and ObjNameTable.
