@@ -56,8 +56,9 @@ In Super Mario Galaxy, there are several Object Types. Some examples are planets
 ![SMG2 Add Object Menu](https://cdn.discordapp.com/attachments/713356306572115990/925740252415549441/unknown.png)
 
 # BCSV Editor 
-The BCSV Editor is where all BCSV Tables can be edited. Examples of a BCSV file is a galaxies Scenario Data, the SMG2 ScenarioBGMInfo, the PlanetMapDataTable, and ObjNameTable.
+The BCSV Editor is where all BCSV Tables can be edited. Examples of a BCSV file is a galaxies Scenario Data, the SMG2 ScenarioBGMInfo, the PlanetMapDataTable, and ObjNameTable. The BCSV fields are made with Hashes, which any Hash can be generated from the Hash Generator.
 
 ## Hash Generator
+The Hash Generator can calculate a hash for any string as the input, and the Output will be a hash, for example, in Super Hackio’s GLE, he added some BCSV fields to the BCSV. These fields were likely made with the Hash Generator and, well, the BCSV editor itself. 
 
 # MSBT Editor
