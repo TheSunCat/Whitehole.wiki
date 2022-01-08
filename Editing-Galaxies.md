@@ -3,7 +3,7 @@
    - [Controls](https://github.com/RealTheSunCat/Whitehole/wiki/Editing-Galaxies/#Controls)
    - [Object Types](https://github.com/RealTheSunCat/Whitehole/wiki/Editing-Galaxies/#Object-Types)
 3. [BCSV Editor](https://github.com/RealTheSunCat/Whitehole/wiki/#BCSV-Editor)
-   - Hash Generator (WIP)
+   - [Hash Generator](https://github.com/RealTheSunCat/Whitehole/wiki/#Hash-Generator)
 4. MSBT Editor (WIP)
 
 # Galaxy Editor
