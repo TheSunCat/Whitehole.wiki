@@ -2,9 +2,9 @@
 1. [Galaxy Editor](https://github.com/RealTheSunCat/Whitehole/wiki/#Galaxy-Editor)
    - [Controls](https://github.com/RealTheSunCat/Whitehole/wiki/Editing-Galaxies/#Controls)
    - [Object Types](https://github.com/RealTheSunCat/Whitehole/wiki/Editing-Galaxies/#Object-Types)
-3. [BCSV Editor](https://github.com/RealTheSunCat/Whitehole/wiki/#BCSV-Editor)
-   - [Hash Generator](https://github.com/RealTheSunCat/Whitehole/wiki/#Hash-Generator)
-4. MSBT Editor (WIP)
+3. [BCSV Editor](https://github.com/RealTheSunCat/Whitehole/wiki/Editing-Galaxies/#BCSV-Editor)
+   - [Hash Generator](https://github.com/RealTheSunCat/Whitehole/wiki/Editing-Galaxies/#Hash-Generator)
+4. [MSBT Editor](https://github.com/RealTheSunCat/Whitehole/wiki/Editing-Galaxies/#MSBT-Editor)
 
 # Galaxy Editor
 When you open a Galaxy, you should be greeted with a screen that looks something like this:
@@ -56,9 +56,10 @@ In Super Mario Galaxy, there are several Object Types. Some examples are planets
 ![SMG2 Add Object Menu](https://cdn.discordapp.com/attachments/713356306572115990/925740252415549441/unknown.png)
 
 # BCSV Editor 
-The BCSV Editor is where all BCSV Tables can be edited. Examples of a BCSV file is a galaxies Scenario Data, the SMG2 ScenarioBGMInfo, the PlanetMapDataTable, and ObjNameTable. The BCSV fields are made with Hashes, which any Hash can be generated from the Hash Generator.
+The BCSV Editor is where all BCSV Tables can be edited. Examples of a BCSV file is a galaxies Scenario Data, the SMG2 ScenarioBGMInfo, the PlanetMapDataTable, and ObjNameTable. The BCSV fields are made with Hashes, which any Hash can be generated from the Hash Generator. If you are to use the BSCV Editor's Shortcuts, the BCSV File of your choice will open immediately. Otherwise, you will need to input a File and Archive into the editor and click open, only then will the BCSV File be opened.
 
 ## Hash Generator
 The Hash Generator can calculate a hash for any string as the input, and the Output will be a hash, for example, in Super Hackio’s GLE, he added some BCSV fields to the BCSV. These fields were likely made with the Hash Generator and, well, the BCSV editor itself. 
 
 # MSBT Editor
+The MSBT Editor, while most people may not like it, edits SMG2 text files, also known as MSBT files. To edit an MSBT, you must input a file and an archive, just like in the BCSV Editor, if you are not using any of the shortcuts, that is. Whitehole does not have a functioning MSBF Editor, so no text flows can be edited.
