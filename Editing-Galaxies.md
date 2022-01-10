@@ -63,3 +63,5 @@ The Hash Generator can calculate a hash for any string as the input, and the Out
 
 # MSBT Editor
 The MSBT Editor, while most people may not like it, edits SMG2 text files, also known as MSBT files. To edit an MSBT, you must input a file and an archive, just like in the BCSV Editor, if you are not using any of the shortcuts, that is. Whitehole does not have a functioning MSBF Editor, so no text flows can be edited.
+
+[Previous Page](https://github.com/RealTheSunCat/Whitehole/wiki/Getting-Started) [Next Page](https://github.com.RealTheSunCat/Whitehole/wiki/Miscellaneous)
