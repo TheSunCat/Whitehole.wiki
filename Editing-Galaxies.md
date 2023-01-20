@@ -1,4 +1,4 @@
-# # Table of Contents:
+# Table of Contents:
 1. [Galaxy Editor](https://github.com/RealTheSunCat/Whitehole/wiki/#Galaxy-Editor)
    - [Controls](https://github.com/RealTheSunCat/Whitehole/wiki/Editing-Galaxies/#Controls)
    - [Object Types](https://github.com/RealTheSunCat/Whitehole/wiki/Editing-Galaxies/#Object-Types)
@@ -52,7 +52,7 @@ Screenshot: Ctrl + Shift + C
 These are essential to using Whitehole.
 
 ## Object Types
-In Super Mario Galaxy, there are several Object Types. Some examples are planets, or Gravity/Camera Areas, or a MapPart.
+In Super Mario Galaxy, there are several Object Types. Some examples are planets, or Gravity/Camera Areas, or a MapPart. <br/>
 ![SMG2 Add Object Menu](https://cdn.discordapp.com/attachments/713356306572115990/925740252415549441/unknown.png)
 
 # BCSV Editor 
